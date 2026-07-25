@@ -121,13 +121,3 @@ window.addEventListener('scroll', () => {
     }
   });
 });
-
-// ===== IMAGE HOVER ZOOM =====
-document.querySelectorAll('#showcase img').forEach(img => {
-  img.addEventListener('mouseenter', () => {
-    img.style.transform = 'scale(1.05)';
-  });
-  img.addEventListener('mouseleave', () => {
-    img.style.transform = 'scale(1)';
-  });
-});
